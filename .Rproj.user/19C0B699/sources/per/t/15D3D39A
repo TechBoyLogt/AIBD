@@ -3,7 +3,7 @@
     "path": "~/Radboud/Year 3/AIBD/importingdata.R",
     "project_path": "importingdata.R",
     "type": "r_source",
-    "hash": "975284871",
+    "hash": "3922699153",
     "contents": "",
     "dirty": false,
     "created": 1793873449847.0,
@@ -13,15 +13,15 @@
         "tempName": "Untitled1",
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "19,31",
+        "cursorPosition": "23,0",
         "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1793876611,
+    "lastKnownWriteTime": 1794481655,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1793876611526,
+    "last_content_update": 1794481655088,
     "read_only": false,
     "read_only_alternatives": []
 }
