@@ -1,3 +1,12 @@
+# R / RStudio
+.RData
+.Rhistory
+.Rproj.user/
+.Ruserdata
+
+# Generated data
+*.rds
+
+# Course material
 context/
-.Rproj.user
-.csv
+docs/
