@@ -3,10 +3,15 @@
 .Rhistory
 .Rproj.user/
 .Ruserdata
+Rplots.pdf
 
-# Generated data
+# Generated data (rebuild with R/01_data_preparation.R)
 *.rds
 
-# Course material
+# Report drafts and Word lock files
+*.docx
+~$*
+
+# Course material (not ours to publish)
 context/
 docs/
